@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grounds for Thought - Mesa's Premier Coffee Experience</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <div class="logo-icon"></div>
+                <h1>Grounds for Thought</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Grounds for Thought</span>
+            </h1>
+            <p class="hero-subtitle">Where Every Sip Sparks Inspiration</p>
+            <p class="hero-description">Located in the heart of Mesa Community College Library</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon icon-leaf"></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>Handcrafted with premium, locally sourced ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-creative"></div>
+                    <h3>Creative Drinks</h3>
+                    <p>Pop-culture inspired beverages that surprise and delight</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-staff"></div>
+                    <h3>Friendly Staff</h3>
+                    <p>Our baristas make every visit a memorable experience</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon icon-trivia"></div>
+                    <h3>Daily Trivia</h3>
+                    <p>Answer our daily question and get 25¢ off your drink!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Crafted with passion, served with care</p>
+            </div>
+
+            <!-- Hot Beverages -->
+            <div class="menu-category">
+                <h3 class="category-title">
+                    <span class="category-divider"></span>
+                    Hot Beverages
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Drip Coffee</h4>
+                            <span class="menu-tag">House Special</span>
+                        </div>
+                        <p class="menu-description">Our signature house coffee, brewed to perfection</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Sugar</span>
+                            <span class="customization-badge">Sweeteners</span>
+                            <span class="customization-badge">Flavors</span>
+                            <span class="customization-badge">Milk Options</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Americano</h4>
+                        </div>
+                        <p class="menu-description">Rich espresso with hot water for a bold, smooth taste</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Sugar</span>
+                            <span class="customization-badge">Sweeteners</span>
+                            <span class="customization-badge">Flavors</span>
+                            <span class="customization-badge">Milk Options</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h4>Latte / Cappuccino</h4>
+                            <span class="menu-tag popular">Popular</span>
+                        </div>
+                        <p class="menu-description">Espresso with steamed and foamy milk. Available as Flat White or traditional style</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Sugar</span>
+                            <span class="customization-badge">Sweeteners</span>
+                            <span class="customization-badge">Flavors</span>
+                            <span class="customization-badge">Milk Options</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Iced Beverages -->
+            <div class="menu-category">
+                <h3 class="category-title">
+                    <span class="category-divider"></span>
+                    Iced Beverages
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Iced Latte</h4>
+                        </div>
+                        <p class="menu-description">Refreshing espresso and milk, served over ice</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Sugar</span>
+                            <span class="customization-badge">Sweeteners</span>
+                            <span class="customization-badge">Flavors</span>
+                            <span class="customization-badge">Milk Options</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Iced Americano</h4>
+                        </div>
+                        <p class="menu-description">Cool espresso over iced cold water</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Sugar</span>
+                            <span class="customization-badge">Sweeteners</span>
+                            <span class="customization-badge">Flavors</span>
+                            <span class="customization-badge">Milk Options</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specialty Drinks -->
+            <div class="menu-category">
+                <h3 class="category-title">
+                    <span class="category-divider"></span>
+                    Specialty Drinks
+                </h3>
+                <div class="menu-grid">
+                    <div class="menu-item featured">
+                        <div class="menu-item-header">
+                            <h4>Strawberry Fields</h4>
+                            <span class="menu-tag new">New</span>
+                        </div>
+                        <p class="menu-description">Fresh strawberry blended with strawberry essence</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Funky Monkey</h4>
+                        </div>
+                        <p class="menu-description">Banana and chocolate in perfect harmony</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Italian Soda</h4>
+                        </div>
+                        <p class="menu-description">Club soda with your choice of flavors: Strawberry, Mango, or Peach</p>
+                        <div class="menu-customizations">
+                            <span class="customization-badge">Multiple Flavors</span>
+                            <span class="customization-badge">Cream Options</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Frosted Mint</h4>
+                        </div>
+                        <p class="menu-description">Cool and refreshing mint perfection</p>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-header">
+                            <h4>Irish Cream</h4>
+                        </div>
+                        <p class="menu-description">Rich and creamy Irish-inspired delight</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customization Options -->
+            <div class="customization-section">
+                <h3 class="customization-title">Customize Your Drink</h3>
+                <div class="customization-grid">
+                    <div class="customization-item">
+                        <h4>Flavors</h4>
+                        <ul>
+                            <li>Vanilla (+$0.50)</li>
+                            <li>Hazelnut (+$0.50)</li>
+                            <li>Irish Cream (+$0.50)</li>
+                        </ul>
+                    </div>
+                    <div class="customization-item">
+                        <h4>Milk Options</h4>
+                        <ul>
+                            <li>Non-Fat</li>
+                            <li>Half and Half (+$0.75)</li>
+                            <li>Almond Milk (+$0.75)</li>
+                            <li>Soy Milk (+$0.75)</li>
+                            <li>Oat Milk (+$0.75)</li>
+                        </ul>
+                    </div>
+                    <div class="customization-item">
+                        <h4>Sweeteners</h4>
+                        <ul>
+                            <li>Sugar</li>
+                            <li>Sugar-free Sweetener (+$0.50)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="about-description">
+                        Grounds for Thought is more than just a coffee shop – it's a community hub where 
+                        students, faculty, and coffee lovers come together. Located in the Mesa Community 
+                        College Library, we serve up delicious smoothies, creative drinks, yummy sandwiches, 
+                        and other food items that fuel both body and mind.
+                    </p>
+                    <p class="about-description">
+                        Our friendly staff knows coffee inside and out, and we're always excited to create 
+                        something special for you. Stop by in the morning and let us help you start your day 
+                        with a cheerful smile and an amazing cup of coffee!
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">4.7</div>
+                            <div class="stat-label">Rating</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">113+</div>
+                            <div class="stat-label">Reviews</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">Daily</div>
+                            <div class="stat-label">Trivia</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <div class="coffee-cup-icon"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="section-subtitle">We'd love to see you!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon icon-location"></div>
+                        <h3>Location</h3>
+                        <p>1833 W Southern Ave, Mesa, AZ 85202</p>
+                        <p class="contact-detail">Located in: Mesa Community College Library</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon icon-phone"></div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:4804617772">(480) 461-7772</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon icon-clock"></div>
+                        <h3>Hours</h3>
+                        <p>Open daily until 8:30 PM</p>
+                        <p class="contact-detail">Check hours for holiday schedules</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon icon-parking"></div>
+                        <h3>Parking</h3>
+                        <p>Free parking lot & free street parking available</p>
+                    </div>
+                </div>
+                <div class="services-info">
+                    <h3>Our Services</h3>
+                    <div class="services-grid">
+                        <div class="service-item">
+                            <span>Dine-in</span>
+                        </div>
+                        <div class="service-item">
+                            <span>Takeout</span>
+                        </div>
+                        <div class="service-item">
+                            <span>Delivery</span>
+                        </div>
+                        <div class="service-item">
+                            <span>Credit Cards</span>
+                        </div>
+                        <div class="service-item">
+                            <span>NFC Payments</span>
+                        </div>
+                        <div class="service-item">
+                            <span>Free Wi-Fi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Grounds for Thought</h3>
+                    <p>Where Every Sip Sparks Inspiration</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Grounds for Thought. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
